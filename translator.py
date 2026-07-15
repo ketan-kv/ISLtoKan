@@ -1,4 +1,8 @@
-DIGIT_TO_KANNADA = {
+"""Digit to Kannada translation mapping."""
+
+from typing import Dict
+
+DIGIT_TO_KANNADA: Dict[str, str] = {
     "0": "ಸೊನ್ನೆ",
     "1": "ಒಂದು",
     "2": "ಎರಡು",

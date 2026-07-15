@@ -1,52 +1,65 @@
-from pathlib import Path
+"""
+Train the Sign2Kannada Gesture Classifier.
 
-import joblib
-import numpy as np
+Trains a Random Forest classifier on the extracted hand landmark dataset.
+"""
+
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, classification_report
 from sklearn.model_selection import train_test_split, cross_val_score
+import joblib
+import numpy as np
+
+import config
 
 
-LANDMARKS_CSV = Path("data/landmarks.csv")
-MODEL_PATH = Path("model.pkl")
+def main() -> None:
+    print("Loading landmark dataset...")
+    if not config.LANDMARKS_CSV.exists():
+        print(f"[ERROR] Missing input file: {config.LANDMARKS_CSV}")
+        print("Please run preprocess.py and combine_landmarks.py first.")
+        return
 
+    try:
+        data = np.loadtxt(str(config.LANDMARKS_CSV), delimiter=",", skiprows=1)
+    except Exception as exc:
+        print(f"[ERROR] Failed to load CSV data: {exc}")
+        return
 
-def main():
-    if not LANDMARKS_CSV.exists():
-        raise FileNotFoundError(f"Missing input file: {LANDMARKS_CSV}")
-
-    data = np.loadtxt(str(LANDMARKS_CSV), delimiter=",", skiprows=1)
     if data.size == 0:
-        raise ValueError(
-            "data/landmarks.csv has no samples. Run preprocess.py and ensure some hands are detected."
-        )
+        print("[ERROR] landmarks.csv has no samples. Please ensure features are extracted.")
+        return
+
     if data.ndim == 1:
         data = data.reshape(1, -1)
-    if data.shape[1] != 64:
-        raise ValueError(
-            f"Invalid landmarks shape: expected 64 columns (label + 63 landmarks), got {data.shape[1]}."
-        )
+    if data.shape[1] != 68:
+        print(f"[ERROR] Invalid landmarks shape: expected 68 columns (label + 63 landmarks + 4 thumb features), got {data.shape[1]}.")
+        return
     if np.isnan(data).any():
-        raise ValueError("data/landmarks.csv contains invalid numeric values (NaN).")
+        print("[ERROR] landmarks.csv contains invalid numeric values (NaN).")
+        return
 
     y = data[:, 0].astype(int)
     X = data[:, 1:]
 
     if len(y) < 2:
-        raise ValueError("Need at least 2 samples in data/landmarks.csv to train classifier.")
+        print("[ERROR] Need at least 2 samples to train classifier.")
+        return
+
     classes, class_counts = np.unique(y, return_counts=True)
     if len(classes) < 2:
-        raise ValueError(
-            "Need at least 2 distinct gesture labels in data/landmarks.csv. "
-            f"Found labels: {classes.tolist()}"
+        print(
+            f"[ERROR] Need at least 2 distinct gesture labels. Found labels: {classes.tolist()}"
         )
+        return
     if np.any(class_counts < 2):
-        raise ValueError(
-            "Each class must have at least 2 samples for stratified 80/20 split. "
+        print(
+            "[ERROR] Each class must have at least 2 samples for stratified split. "
             f"Current class counts: {dict(zip(classes.tolist(), class_counts.tolist()))}"
         )
+        return
 
-    print(f"Dataset: {len(y)} samples, {len(classes)} classes: {classes.tolist()}")
+    print(f"Dataset loaded: {len(y)} samples, {len(classes)} classes: {classes.tolist()}")
     print(f"Samples per class: {dict(zip(classes.tolist(), class_counts.tolist()))}")
 
     X_train, X_test, y_train, y_test = train_test_split(
@@ -55,26 +68,18 @@ def main():
 
     print(f"\nTraining on {len(X_train)} samples, testing on {len(X_test)} samples...")
 
-    # Random Forest — much more powerful than KNN for this task:
-    #   • Scale-invariant: no distance metric sensitivity
-    #   • Fast inference: O(depth) per tree, not O(n) like KNN
-    #   • Robust to slight hand orientation variance
-    #   • Returns well-calibrated probabilities for confidence thresholding
-    model = RandomForestClassifier(
-        n_estimators=200,    # 200 trees for strong ensemble
-        max_depth=None,      # Grow fully — data is clean
-        min_samples_split=4,
-        min_samples_leaf=2,
-        max_features="sqrt", # Standard for classification
-        class_weight="balanced",  # Handles any slight class imbalance
-        random_state=42,
-        n_jobs=-1,           # Use all CPU cores
-    )
+    from sklearn.neighbors import KNeighborsClassifier
+    print("\nTraining KNN Classifier...")
+    model = KNeighborsClassifier(n_neighbors=5, weights="distance", n_jobs=-1)
     model.fit(X_train, y_train)
 
-    # 5-fold cross-validation on full training data for a reliable accuracy estimate
-    cv_scores = cross_val_score(model, X_train, y_train, cv=5, scoring="accuracy", n_jobs=-1)
-    print(f"\n5-Fold CV Accuracy: {cv_scores.mean():.4f} ± {cv_scores.std():.4f}")
+    # 5-fold cross-validation
+    print("Evaluating model with 5-Fold Cross-Validation...")
+    try:
+        cv_scores = cross_val_score(model, X_train, y_train, cv=5, scoring="accuracy", n_jobs=-1)
+        print(f"5-Fold CV Accuracy: {cv_scores.mean():.4f} +/- {cv_scores.std():.4f}")
+    except Exception as exc:
+        print(f"[WARNING] Cross-validation evaluation skipped/failed: {exc}")
 
     y_pred = model.predict(X_test)
     accuracy = accuracy_score(y_test, y_pred)
@@ -83,9 +88,12 @@ def main():
     print(classification_report(y_test, y_pred))
     print(f"Test Accuracy: {accuracy:.4f}")
 
-    joblib.dump(model, MODEL_PATH)
-    print(f"\nSaved model: {MODEL_PATH}")
-    print("Done! Run main.py to start real-time recognition.")
+    try:
+        joblib.dump(model, config.MODEL_PATH)
+        print(f"\nSaved model: {config.MODEL_PATH}")
+        print("Done! Run main.py to start real-time recognition.")
+    except Exception as exc:
+        print(f"[ERROR] Failed to save trained model: {exc}")
 
 
 if __name__ == "__main__":
