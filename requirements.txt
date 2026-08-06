@@ -5,3 +5,5 @@ numpy
 tqdm
 Pillow
 joblib
+pandas
+matplotlib

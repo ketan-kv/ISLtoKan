@@ -14,8 +14,23 @@ myenv/
 # OS
 .DS_Store
 
-# Large datasets and video files
+# Large datasets and video +iles
+data/
 video_data/
 video_dataset/
-video_model/
 Video_word_context/
+INCLUDE dataset/
+
+# Model outputs and logs
+video_model/checkpoints/
+video_model/preprocessing/processed/
+video_model/run_seq_*/
+video_model/original_seed_*/
+video_model/interpolated_seed_*/
+video_model/*_seed_*/
+cv_run_*.txt
+*_output.txt
+*_output_resume.txt
+grand_experiment.log
+resume_grand_experiment.log
+include_backup_originals/

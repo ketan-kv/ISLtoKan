@@ -1,0 +1,2379 @@
+{
+  "label_to_idx": {
+    "Actor": 0,
+    "Adult": 1,
+    "Afternoon": 2,
+    "alive": 3,
+    "Alright": 4,
+    "Animal": 5,
+    "Artist": 6,
+    "Attack": 7,
+    "Author": 8,
+    "Baby": 9,
+    "bad": 10,
+    "Bag": 11,
+    "Ball": 12,
+    "Bank": 13,
+    "Bathroom": 14,
+    "Beautiful": 15,
+    "Bed": 16,
+    "Bedroom": 17,
+    "Bicycle": 18,
+    "big large": 19,
+    "Bill": 20,
+    "Bird": 21,
+    "Black": 22,
+    "Blind": 23,
+    "Blue": 24,
+    "Boat": 25,
+    "Book": 26,
+    "Box": 27,
+    "Boy": 28,
+    "Brother": 29,
+    "Brown": 30,
+    "Bus": 31,
+    "Camera": 32,
+    "Car": 33,
+    "Card": 34,
+    "Cat": 35,
+    "Cell phone": 36,
+    "Chair": 37,
+    "cheap": 38,
+    "Child": 39,
+    "City": 40,
+    "clean": 41,
+    "Clock": 42,
+    "Clothing": 43,
+    "cold": 44,
+    "Colour": 45,
+    "Computer": 46,
+    "cool": 47,
+    "Court": 48,
+    "Cow": 49,
+    "Crowd": 50,
+    "curved": 51,
+    "Daughter": 52,
+    "dead": 53,
+    "Deaf": 54,
+    "Death": 55,
+    "deep": 56,
+    "dirty": 57,
+    "Doctor": 58,
+    "Dog": 59,
+    "Door": 60,
+    "Dream": 61,
+    "Dress": 62,
+    "dry": 63,
+    "Election": 64,
+    "Energy": 65,
+    "Evening": 66,
+    "Ex. Monsoon": 67,
+    "Exercise": 68,
+    "expensive": 69,
+    "Fall": 70,
+    "Family": 71,
+    "famous": 72,
+    "Fan": 73,
+    "fast": 74,
+    "Father": 75,
+    "female": 76,
+    "Fish": 77,
+    "flat": 78,
+    "Friday": 79,
+    "Friend": 80,
+    "Gift": 81,
+    "Girl": 82,
+    "God": 83,
+    "good": 84,
+    "Good afternoon": 85,
+    "Good evening": 86,
+    "Good Morning": 87,
+    "Good night": 88,
+    "Grandfather": 89,
+    "Grandmother": 90,
+    "Green": 91,
+    "Grey": 92,
+    "Ground": 93,
+    "Gun": 94,
+    "happy": 95,
+    "hard": 96,
+    "Hat": 97,
+    "he": 98,
+    "healthy": 99,
+    "heavy": 100,
+    "Hello": 101,
+    "high": 102,
+    "Horse": 103,
+    "Hospital": 104,
+    "hot": 105,
+    "Hour": 106,
+    "House": 107,
+    "How are you": 108,
+    "Husband": 109,
+    "I": 110,
+    "India": 111,
+    "it": 112,
+    "Job": 113,
+    "Key": 114,
+    "King": 115,
+    "Kitchen": 116,
+    "Lamp": 117,
+    "Laptop": 118,
+    "Lawyer": 119,
+    "Letter": 120,
+    "Library": 121,
+    "light": 122,
+    "Location": 123,
+    "Lock": 124,
+    "long": 125,
+    "loose": 126,
+    "loud": 127,
+    "low": 128,
+    "male": 129,
+    "Man": 130,
+    "Manager": 131,
+    "Market": 132,
+    "Marriage": 133,
+    "Mean": 134,
+    "Medicine": 135,
+    "Minute": 136,
+    "Monday": 137,
+    "Money": 138,
+    "Month": 139,
+    "Morning": 140,
+    "Mother": 141,
+    "Mouse": 142,
+    "narrow": 143,
+    "Neighbour": 144,
+    "new": 145,
+    "Newspaper": 146,
+    "Nice": 147,
+    "Night": 148,
+    "Office": 149,
+    "old": 150,
+    "Orange": 151,
+    "Page": 152,
+    "Paint": 153,
+    "Pant": 154,
+    "Paper": 155,
+    "Parent": 156,
+    "Park": 157,
+    "Patient": 158,
+    "Peace": 159,
+    "Pen": 160,
+    "Pencil": 161,
+    "Photograph": 162,
+    "Pink": 163,
+    "Plane": 164,
+    "Player": 165,
+    "Pleased": 166,
+    "Pocket": 167,
+    "Police": 168,
+    "poor": 169,
+    "President": 170,
+    "Price": 171,
+    "Priest": 172,
+    "Queen": 173,
+    "quiet": 174,
+    "Race (ethnicity)": 175,
+    "Radio": 176,
+    "Red": 177,
+    "Religion": 178,
+    "Reporter": 179,
+    "Restaurant": 180,
+    "rich": 181,
+    "Ring": 182,
+    "sad": 183,
+    "Saturday": 184,
+    "School": 185,
+    "Science": 186,
+    "Screen": 187,
+    "Season": 188,
+    "Second": 189,
+    "Secretary": 190,
+    "shallow": 191,
+    "she": 192,
+    "Shirt": 193,
+    "Shoes": 194,
+    "short": 195,
+    "sick": 196,
+    "Sign": 197,
+    "Sister": 198,
+    "Skirt": 199,
+    "slow": 200,
+    "small little": 201,
+    "Soap": 202,
+    "soft": 203,
+    "Soldier": 204,
+    "Son": 205,
+    "Sport": 206,
+    "Spring": 207,
+    "Store or Shop": 208,
+    "Street or Road": 209,
+    "strong": 210,
+    "Student": 211,
+    "Suit": 212,
+    "Summer": 213,
+    "Sunday": 214,
+    "T-Shirt": 215,
+    "Table": 216,
+    "tall": 217,
+    "Teacher": 218,
+    "Team": 219,
+    "Technology": 220,
+    "Telephone": 221,
+    "Television": 222,
+    "Temple": 223,
+    "Thank you": 224,
+    "they": 225,
+    "thick": 226,
+    "thin": 227,
+    "Thursday": 228,
+    "tight": 229,
+    "Time": 230,
+    "Today": 231,
+    "Tomorrow": 232,
+    "Tool": 233,
+    "Train": 234,
+    "Train Station": 235,
+    "train ticket": 236,
+    "Transportation": 237,
+    "Truck": 238,
+    "Tuesday": 239,
+    "Ugly": 240,
+    "University": 241,
+    "Waiter": 242,
+    "War": 243,
+    "warm": 244,
+    "we": 245,
+    "weak": 246,
+    "Wednesday": 247,
+    "Week": 248,
+    "wet": 249,
+    "White": 250,
+    "wide": 251,
+    "Wife": 252,
+    "Window": 253,
+    "Winter": 254,
+    "Woman": 255,
+    "Year": 256,
+    "Yellow": 257,
+    "Yesterday": 258,
+    "you": 259,
+    "you (plural)": 260,
+    "young": 261
+  },
+  "idx_to_label": {
+    "0": "Actor",
+    "1": "Adult",
+    "2": "Afternoon",
+    "3": "alive",
+    "4": "Alright",
+    "5": "Animal",
+    "6": "Artist",
+    "7": "Attack",
+    "8": "Author",
+    "9": "Baby",
+    "10": "bad",
+    "11": "Bag",
+    "12": "Ball",
+    "13": "Bank",
+    "14": "Bathroom",
+    "15": "Beautiful",
+    "16": "Bed",
+    "17": "Bedroom",
+    "18": "Bicycle",
+    "19": "big large",
+    "20": "Bill",
+    "21": "Bird",
+    "22": "Black",
+    "23": "Blind",
+    "24": "Blue",
+    "25": "Boat",
+    "26": "Book",
+    "27": "Box",
+    "28": "Boy",
+    "29": "Brother",
+    "30": "Brown",
+    "31": "Bus",
+    "32": "Camera",
+    "33": "Car",
+    "34": "Card",
+    "35": "Cat",
+    "36": "Cell phone",
+    "37": "Chair",
+    "38": "cheap",
+    "39": "Child",
+    "40": "City",
+    "41": "clean",
+    "42": "Clock",
+    "43": "Clothing",
+    "44": "cold",
+    "45": "Colour",
+    "46": "Computer",
+    "47": "cool",
+    "48": "Court",
+    "49": "Cow",
+    "50": "Crowd",
+    "51": "curved",
+    "52": "Daughter",
+    "53": "dead",
+    "54": "Deaf",
+    "55": "Death",
+    "56": "deep",
+    "57": "dirty",
+    "58": "Doctor",
+    "59": "Dog",
+    "60": "Door",
+    "61": "Dream",
+    "62": "Dress",
+    "63": "dry",
+    "64": "Election",
+    "65": "Energy",
+    "66": "Evening",
+    "67": "Ex. Monsoon",
+    "68": "Exercise",
+    "69": "expensive",
+    "70": "Fall",
+    "71": "Family",
+    "72": "famous",
+    "73": "Fan",
+    "74": "fast",
+    "75": "Father",
+    "76": "female",
+    "77": "Fish",
+    "78": "flat",
+    "79": "Friday",
+    "80": "Friend",
+    "81": "Gift",
+    "82": "Girl",
+    "83": "God",
+    "84": "good",
+    "85": "Good afternoon",
+    "86": "Good evening",
+    "87": "Good Morning",
+    "88": "Good night",
+    "89": "Grandfather",
+    "90": "Grandmother",
+    "91": "Green",
+    "92": "Grey",
+    "93": "Ground",
+    "94": "Gun",
+    "95": "happy",
+    "96": "hard",
+    "97": "Hat",
+    "98": "he",
+    "99": "healthy",
+    "100": "heavy",
+    "101": "Hello",
+    "102": "high",
+    "103": "Horse",
+    "104": "Hospital",
+    "105": "hot",
+    "106": "Hour",
+    "107": "House",
+    "108": "How are you",
+    "109": "Husband",
+    "110": "I",
+    "111": "India",
+    "112": "it",
+    "113": "Job",
+    "114": "Key",
+    "115": "King",
+    "116": "Kitchen",
+    "117": "Lamp",
+    "118": "Laptop",
+    "119": "Lawyer",
+    "120": "Letter",
+    "121": "Library",
+    "122": "light",
+    "123": "Location",
+    "124": "Lock",
+    "125": "long",
+    "126": "loose",
+    "127": "loud",
+    "128": "low",
+    "129": "male",
+    "130": "Man",
+    "131": "Manager",
+    "132": "Market",
+    "133": "Marriage",
+    "134": "Mean",
+    "135": "Medicine",
+    "136": "Minute",
+    "137": "Monday",
+    "138": "Money",
+    "139": "Month",
+    "140": "Morning",
+    "141": "Mother",
+    "142": "Mouse",
+    "143": "narrow",
+    "144": "Neighbour",
+    "145": "new",
+    "146": "Newspaper",
+    "147": "Nice",
+    "148": "Night",
+    "149": "Office",
+    "150": "old",
+    "151": "Orange",
+    "152": "Page",
+    "153": "Paint",
+    "154": "Pant",
+    "155": "Paper",
+    "156": "Parent",
+    "157": "Park",
+    "158": "Patient",
+    "159": "Peace",
+    "160": "Pen",
+    "161": "Pencil",
+    "162": "Photograph",
+    "163": "Pink",
+    "164": "Plane",
+    "165": "Player",
+    "166": "Pleased",
+    "167": "Pocket",
+    "168": "Police",
+    "169": "poor",
+    "170": "President",
+    "171": "Price",
+    "172": "Priest",
+    "173": "Queen",
+    "174": "quiet",
+    "175": "Race (ethnicity)",
+    "176": "Radio",
+    "177": "Red",
+    "178": "Religion",
+    "179": "Reporter",
+    "180": "Restaurant",
+    "181": "rich",
+    "182": "Ring",
+    "183": "sad",
+    "184": "Saturday",
+    "185": "School",
+    "186": "Science",
+    "187": "Screen",
+    "188": "Season",
+    "189": "Second",
+    "190": "Secretary",
+    "191": "shallow",
+    "192": "she",
+    "193": "Shirt",
+    "194": "Shoes",
+    "195": "short",
+    "196": "sick",
+    "197": "Sign",
+    "198": "Sister",
+    "199": "Skirt",
+    "200": "slow",
+    "201": "small little",
+    "202": "Soap",
+    "203": "soft",
+    "204": "Soldier",
+    "205": "Son",
+    "206": "Sport",
+    "207": "Spring",
+    "208": "Store or Shop",
+    "209": "Street or Road",
+    "210": "strong",
+    "211": "Student",
+    "212": "Suit",
+    "213": "Summer",
+    "214": "Sunday",
+    "215": "T-Shirt",
+    "216": "Table",
+    "217": "tall",
+    "218": "Teacher",
+    "219": "Team",
+    "220": "Technology",
+    "221": "Telephone",
+    "222": "Television",
+    "223": "Temple",
+    "224": "Thank you",
+    "225": "they",
+    "226": "thick",
+    "227": "thin",
+    "228": "Thursday",
+    "229": "tight",
+    "230": "Time",
+    "231": "Today",
+    "232": "Tomorrow",
+    "233": "Tool",
+    "234": "Train",
+    "235": "Train Station",
+    "236": "train ticket",
+    "237": "Transportation",
+    "238": "Truck",
+    "239": "Tuesday",
+    "240": "Ugly",
+    "241": "University",
+    "242": "Waiter",
+    "243": "War",
+    "244": "warm",
+    "245": "we",
+    "246": "weak",
+    "247": "Wednesday",
+    "248": "Week",
+    "249": "wet",
+    "250": "White",
+    "251": "wide",
+    "252": "Wife",
+    "253": "Window",
+    "254": "Winter",
+    "255": "Woman",
+    "256": "Year",
+    "257": "Yellow",
+    "258": "Yesterday",
+    "259": "you",
+    "260": "you (plural)",
+    "261": "young"
+  },
+  "qualified_to_idx": {
+    "Jobs/Actor": 0,
+    "People/Adult": 1,
+    "Days_and_Time/Afternoon": 2,
+    "Adjectives/alive": 3,
+    "Greetings/Alright": 4,
+    "Animals/Animal": 5,
+    "Jobs/Artist": 6,
+    "Society/Attack": 7,
+    "Jobs/Author": 8,
+    "People/Baby": 9,
+    "Adjectives/bad": 10,
+    "Home/Bag": 11,
+    "Society/Ball": 12,
+    "Places/Bank": 13,
+    "Home/Bathroom": 14,
+    "Adjectives/Beautiful": 15,
+    "Home/Bed": 16,
+    "Home/Bedroom": 17,
+    "Means_of_Transportation/Bicycle": 18,
+    "Adjectives/big large": 19,
+    "Society/Bill": 20,
+    "Animals/Bird": 21,
+    "Colours/Black": 22,
+    "Adjectives/Blind": 23,
+    "Colours/Blue": 24,
+    "Means_of_Transportation/Boat": 25,
+    "Home/Book": 26,
+    "Home/Box": 27,
+    "People/Boy": 28,
+    "People/Brother": 29,
+    "Colours/Brown": 30,
+    "Means_of_Transportation/Bus": 31,
+    "Electronics/Camera": 32,
+    "Means_of_Transportation/Car": 33,
+    "Home/Card": 34,
+    "Animals/Cat": 35,
+    "Electronics/Cell phone": 36,
+    "Home/Chair": 37,
+    "Adjectives/cheap": 38,
+    "People/Child": 39,
+    "Places/City": 40,
+    "Adjectives/clean": 41,
+    "Electronics/Clock": 42,
+    "Clothes/Clothing": 43,
+    "Adjectives/cold": 44,
+    "Colours/Colour": 45,
+    "Electronics/Computer": 46,
+    "Adjectives/cool": 47,
+    "Places/Court": 48,
+    "Animals/Cow": 49,
+    "People/Crowd": 50,
+    "Adjectives/curved": 51,
+    "People/Daughter": 52,
+    "Adjectives/dead": 53,
+    "Adjectives/Deaf": 54,
+    "Society/Death": 55,
+    "Adjectives/deep": 56,
+    "Adjectives/dirty": 57,
+    "Jobs/Doctor": 58,
+    "Animals/Dog": 59,
+    "Home/Door": 60,
+    "Home/Dream": 61,
+    "Clothes/Dress": 62,
+    "Adjectives/dry": 63,
+    "Society/Election": 64,
+    "Society/Energy": 65,
+    "Days_and_Time/Evening": 66,
+    "Seasons/Ex. Monsoon": 67,
+    "Society/Exercise": 68,
+    "Adjectives/expensive": 69,
+    "Seasons/Fall": 70,
+    "People/Family": 71,
+    "Adjectives/famous": 72,
+    "Electronics/Fan": 73,
+    "Adjectives/fast": 74,
+    "People/Father": 75,
+    "Adjectives/female": 76,
+    "Animals/Fish": 77,
+    "Adjectives/flat": 78,
+    "Days_and_Time/Friday": 79,
+    "People/Friend": 80,
+    "Home/Gift": 81,
+    "People/Girl": 82,
+    "Society/God": 83,
+    "Adjectives/good": 84,
+    "Greetings/Good afternoon": 85,
+    "Greetings/Good evening": 86,
+    "Greetings/Good Morning": 87,
+    "Greetings/Good night": 88,
+    "People/Grandfather": 89,
+    "People/Grandmother": 90,
+    "Colours/Green": 91,
+    "Colours/Grey": 92,
+    "Places/Ground": 93,
+    "Society/Gun": 94,
+    "Adjectives/happy": 95,
+    "Adjectives/hard": 96,
+    "Clothes/Hat": 97,
+    "Pronouns/he": 98,
+    "Adjectives/healthy": 99,
+    "Adjectives/heavy": 100,
+    "Greetings/Hello": 101,
+    "Adjectives/high": 102,
+    "Animals/Horse": 103,
+    "Places/Hospital": 104,
+    "Adjectives/hot": 105,
+    "Days_and_Time/Hour": 106,
+    "Places/House": 107,
+    "Greetings/How are you": 108,
+    "People/Husband": 109,
+    "Pronouns/I": 110,
+    "Places/India": 111,
+    "Pronouns/it": 112,
+    "Jobs/Job": 113,
+    "Home/Key": 114,
+    "People/King": 115,
+    "Home/Kitchen": 116,
+    "Electronics/Lamp": 117,
+    "Electronics/Laptop": 118,
+    "Jobs/Lawyer": 119,
+    "Home/Letter": 120,
+    "Places/Library": 121,
+    "Adjectives/light": 122,
+    "Places/Location": 123,
+    "Home/Lock": 124,
+    "Adjectives/long": 125,
+    "Adjectives/loose": 126,
+    "Adjectives/loud": 127,
+    "Adjectives/low": 128,
+    "Adjectives/male": 129,
+    "People/Man": 130,
+    "Jobs/Manager": 131,
+    "Places/Market": 132,
+    "Society/Marriage": 133,
+    "Adjectives/Mean": 134,
+    "Society/Medicine": 135,
+    "Days_and_Time/Minute": 136,
+    "Days_and_Time/Monday": 137,
+    "Society/Money": 138,
+    "Days_and_Time/Month": 139,
+    "Days_and_Time/Morning": 140,
+    "People/Mother": 141,
+    "Animals/Mouse": 142,
+    "Adjectives/narrow": 143,
+    "People/Neighbour": 144,
+    "Adjectives/new": 145,
+    "Society/Newspaper": 146,
+    "Adjectives/Nice": 147,
+    "Days_and_Time/Night": 148,
+    "Places/Office": 149,
+    "Adjectives/old": 150,
+    "Colours/Orange": 151,
+    "Home/Page": 152,
+    "Home/Paint": 153,
+    "Clothes/Pant": 154,
+    "Home/Paper": 155,
+    "People/Parent": 156,
+    "Places/Park": 157,
+    "Jobs/Patient": 158,
+    "Society/Peace": 159,
+    "Home/Pen": 160,
+    "Home/Pencil": 161,
+    "Home/Photograph": 162,
+    "Colours/Pink": 163,
+    "Means_of_Transportation/Plane": 164,
+    "People/Player": 165,
+    "Greetings/Pleased": 166,
+    "Clothes/Pocket": 167,
+    "Jobs/Police": 168,
+    "Adjectives/poor": 169,
+    "People/President": 170,
+    "Society/Price": 171,
+    "Jobs/Priest": 172,
+    "People/Queen": 173,
+    "Adjectives/quiet": 174,
+    "Society/Race (ethnicity)": 175,
+    "Electronics/Radio": 176,
+    "Colours/Red": 177,
+    "Society/Religion": 178,
+    "Jobs/Reporter": 179,
+    "Places/Restaurant": 180,
+    "Adjectives/rich": 181,
+    "Home/Ring": 182,
+    "Adjectives/sad": 183,
+    "Days_and_Time/Saturday": 184,
+    "Places/School": 185,
+    "Society/Science": 186,
+    "Electronics/Screen": 187,
+    "Seasons/Season": 188,
+    "Days_and_Time/Second": 189,
+    "Jobs/Secretary": 190,
+    "Adjectives/shallow": 191,
+    "Pronouns/she": 192,
+    "Clothes/Shirt": 193,
+    "Clothes/Shoes": 194,
+    "Adjectives/short": 195,
+    "Adjectives/sick": 196,
+    "Society/Sign": 197,
+    "People/Sister": 198,
+    "Clothes/Skirt": 199,
+    "Adjectives/slow": 200,
+    "Adjectives/small little": 201,
+    "Home/Soap": 202,
+    "Adjectives/soft": 203,
+    "Jobs/Soldier": 204,
+    "People/Son": 205,
+    "Society/Sport": 206,
+    "Seasons/Spring": 207,
+    "Places/Store or Shop": 208,
+    "Places/Street or Road": 209,
+    "Adjectives/strong": 210,
+    "Jobs/Student": 211,
+    "Clothes/Suit": 212,
+    "Seasons/Summer": 213,
+    "Days_and_Time/Sunday": 214,
+    "Clothes/T-Shirt": 215,
+    "Home/Table": 216,
+    "Adjectives/tall": 217,
+    "Jobs/Teacher": 218,
+    "Society/Team": 219,
+    "Society/Technology": 220,
+    "Home/Telephone": 221,
+    "Electronics/Television": 222,
+    "Places/Temple": 223,
+    "Greetings/Thank you": 224,
+    "Pronouns/they": 225,
+    "Adjectives/thick": 226,
+    "Adjectives/thin": 227,
+    "Days_and_Time/Thursday": 228,
+    "Adjectives/tight": 229,
+    "Days_and_Time/Time": 230,
+    "Days_and_Time/Today": 231,
+    "Days_and_Time/Tomorrow": 232,
+    "Home/Tool": 233,
+    "Means_of_Transportation/Train": 234,
+    "Places/Train Station": 235,
+    "Means_of_Transportation/train ticket": 236,
+    "Means_of_Transportation/Transportation": 237,
+    "Means_of_Transportation/Truck": 238,
+    "Days_and_Time/Tuesday": 239,
+    "Adjectives/Ugly": 240,
+    "Places/University": 241,
+    "Jobs/Waiter": 242,
+    "Society/War": 243,
+    "Adjectives/warm": 244,
+    "Pronouns/we": 245,
+    "Adjectives/weak": 246,
+    "Days_and_Time/Wednesday": 247,
+    "Days_and_Time/Week": 248,
+    "Adjectives/wet": 249,
+    "Colours/White": 250,
+    "Adjectives/wide": 251,
+    "People/Wife": 252,
+    "Home/Window": 253,
+    "Seasons/Winter": 254,
+    "People/Woman": 255,
+    "Days_and_Time/Year": 256,
+    "Colours/Yellow": 257,
+    "Days_and_Time/Yesterday": 258,
+    "Pronouns/you": 259,
+    "Pronouns/you (plural)": 260,
+    "Adjectives/young": 261
+  },
+  "idx_to_qualified": {
+    "0": "Jobs/Actor",
+    "1": "People/Adult",
+    "2": "Days_and_Time/Afternoon",
+    "3": "Adjectives/alive",
+    "4": "Greetings/Alright",
+    "5": "Animals/Animal",
+    "6": "Jobs/Artist",
+    "7": "Society/Attack",
+    "8": "Jobs/Author",
+    "9": "People/Baby",
+    "10": "Adjectives/bad",
+    "11": "Home/Bag",
+    "12": "Society/Ball",
+    "13": "Places/Bank",
+    "14": "Home/Bathroom",
+    "15": "Adjectives/Beautiful",
+    "16": "Home/Bed",
+    "17": "Home/Bedroom",
+    "18": "Means_of_Transportation/Bicycle",
+    "19": "Adjectives/big large",
+    "20": "Society/Bill",
+    "21": "Animals/Bird",
+    "22": "Colours/Black",
+    "23": "Adjectives/Blind",
+    "24": "Colours/Blue",
+    "25": "Means_of_Transportation/Boat",
+    "26": "Home/Book",
+    "27": "Home/Box",
+    "28": "People/Boy",
+    "29": "People/Brother",
+    "30": "Colours/Brown",
+    "31": "Means_of_Transportation/Bus",
+    "32": "Electronics/Camera",
+    "33": "Means_of_Transportation/Car",
+    "34": "Home/Card",
+    "35": "Animals/Cat",
+    "36": "Electronics/Cell phone",
+    "37": "Home/Chair",
+    "38": "Adjectives/cheap",
+    "39": "People/Child",
+    "40": "Places/City",
+    "41": "Adjectives/clean",
+    "42": "Electronics/Clock",
+    "43": "Clothes/Clothing",
+    "44": "Adjectives/cold",
+    "45": "Colours/Colour",
+    "46": "Electronics/Computer",
+    "47": "Adjectives/cool",
+    "48": "Places/Court",
+    "49": "Animals/Cow",
+    "50": "People/Crowd",
+    "51": "Adjectives/curved",
+    "52": "People/Daughter",
+    "53": "Adjectives/dead",
+    "54": "Adjectives/Deaf",
+    "55": "Society/Death",
+    "56": "Adjectives/deep",
+    "57": "Adjectives/dirty",
+    "58": "Jobs/Doctor",
+    "59": "Animals/Dog",
+    "60": "Home/Door",
+    "61": "Home/Dream",
+    "62": "Clothes/Dress",
+    "63": "Adjectives/dry",
+    "64": "Society/Election",
+    "65": "Society/Energy",
+    "66": "Days_and_Time/Evening",
+    "67": "Seasons/Ex. Monsoon",
+    "68": "Society/Exercise",
+    "69": "Adjectives/expensive",
+    "70": "Seasons/Fall",
+    "71": "People/Family",
+    "72": "Adjectives/famous",
+    "73": "Electronics/Fan",
+    "74": "Adjectives/fast",
+    "75": "People/Father",
+    "76": "Adjectives/female",
+    "77": "Animals/Fish",
+    "78": "Adjectives/flat",
+    "79": "Days_and_Time/Friday",
+    "80": "People/Friend",
+    "81": "Home/Gift",
+    "82": "People/Girl",
+    "83": "Society/God",
+    "84": "Adjectives/good",
+    "85": "Greetings/Good afternoon",
+    "86": "Greetings/Good evening",
+    "87": "Greetings/Good Morning",
+    "88": "Greetings/Good night",
+    "89": "People/Grandfather",
+    "90": "People/Grandmother",
+    "91": "Colours/Green",
+    "92": "Colours/Grey",
+    "93": "Places/Ground",
+    "94": "Society/Gun",
+    "95": "Adjectives/happy",
+    "96": "Adjectives/hard",
+    "97": "Clothes/Hat",
+    "98": "Pronouns/he",
+    "99": "Adjectives/healthy",
+    "100": "Adjectives/heavy",
+    "101": "Greetings/Hello",
+    "102": "Adjectives/high",
+    "103": "Animals/Horse",
+    "104": "Places/Hospital",
+    "105": "Adjectives/hot",
+    "106": "Days_and_Time/Hour",
+    "107": "Places/House",
+    "108": "Greetings/How are you",
+    "109": "People/Husband",
+    "110": "Pronouns/I",
+    "111": "Places/India",
+    "112": "Pronouns/it",
+    "113": "Jobs/Job",
+    "114": "Home/Key",
+    "115": "People/King",
+    "116": "Home/Kitchen",
+    "117": "Electronics/Lamp",
+    "118": "Electronics/Laptop",
+    "119": "Jobs/Lawyer",
+    "120": "Home/Letter",
+    "121": "Places/Library",
+    "122": "Adjectives/light",
+    "123": "Places/Location",
+    "124": "Home/Lock",
+    "125": "Adjectives/long",
+    "126": "Adjectives/loose",
+    "127": "Adjectives/loud",
+    "128": "Adjectives/low",
+    "129": "Adjectives/male",
+    "130": "People/Man",
+    "131": "Jobs/Manager",
+    "132": "Places/Market",
+    "133": "Society/Marriage",
+    "134": "Adjectives/Mean",
+    "135": "Society/Medicine",
+    "136": "Days_and_Time/Minute",
+    "137": "Days_and_Time/Monday",
+    "138": "Society/Money",
+    "139": "Days_and_Time/Month",
+    "140": "Days_and_Time/Morning",
+    "141": "People/Mother",
+    "142": "Animals/Mouse",
+    "143": "Adjectives/narrow",
+    "144": "People/Neighbour",
+    "145": "Adjectives/new",
+    "146": "Society/Newspaper",
+    "147": "Adjectives/Nice",
+    "148": "Days_and_Time/Night",
+    "149": "Places/Office",
+    "150": "Adjectives/old",
+    "151": "Colours/Orange",
+    "152": "Home/Page",
+    "153": "Home/Paint",
+    "154": "Clothes/Pant",
+    "155": "Home/Paper",
+    "156": "People/Parent",
+    "157": "Places/Park",
+    "158": "Jobs/Patient",
+    "159": "Society/Peace",
+    "160": "Home/Pen",
+    "161": "Home/Pencil",
+    "162": "Home/Photograph",
+    "163": "Colours/Pink",
+    "164": "Means_of_Transportation/Plane",
+    "165": "People/Player",
+    "166": "Greetings/Pleased",
+    "167": "Clothes/Pocket",
+    "168": "Jobs/Police",
+    "169": "Adjectives/poor",
+    "170": "People/President",
+    "171": "Society/Price",
+    "172": "Jobs/Priest",
+    "173": "People/Queen",
+    "174": "Adjectives/quiet",
+    "175": "Society/Race (ethnicity)",
+    "176": "Electronics/Radio",
+    "177": "Colours/Red",
+    "178": "Society/Religion",
+    "179": "Jobs/Reporter",
+    "180": "Places/Restaurant",
+    "181": "Adjectives/rich",
+    "182": "Home/Ring",
+    "183": "Adjectives/sad",
+    "184": "Days_and_Time/Saturday",
+    "185": "Places/School",
+    "186": "Society/Science",
+    "187": "Electronics/Screen",
+    "188": "Seasons/Season",
+    "189": "Days_and_Time/Second",
+    "190": "Jobs/Secretary",
+    "191": "Adjectives/shallow",
+    "192": "Pronouns/she",
+    "193": "Clothes/Shirt",
+    "194": "Clothes/Shoes",
+    "195": "Adjectives/short",
+    "196": "Adjectives/sick",
+    "197": "Society/Sign",
+    "198": "People/Sister",
+    "199": "Clothes/Skirt",
+    "200": "Adjectives/slow",
+    "201": "Adjectives/small little",
+    "202": "Home/Soap",
+    "203": "Adjectives/soft",
+    "204": "Jobs/Soldier",
+    "205": "People/Son",
+    "206": "Society/Sport",
+    "207": "Seasons/Spring",
+    "208": "Places/Store or Shop",
+    "209": "Places/Street or Road",
+    "210": "Adjectives/strong",
+    "211": "Jobs/Student",
+    "212": "Clothes/Suit",
+    "213": "Seasons/Summer",
+    "214": "Days_and_Time/Sunday",
+    "215": "Clothes/T-Shirt",
+    "216": "Home/Table",
+    "217": "Adjectives/tall",
+    "218": "Jobs/Teacher",
+    "219": "Society/Team",
+    "220": "Society/Technology",
+    "221": "Home/Telephone",
+    "222": "Electronics/Television",
+    "223": "Places/Temple",
+    "224": "Greetings/Thank you",
+    "225": "Pronouns/they",
+    "226": "Adjectives/thick",
+    "227": "Adjectives/thin",
+    "228": "Days_and_Time/Thursday",
+    "229": "Adjectives/tight",
+    "230": "Days_and_Time/Time",
+    "231": "Days_and_Time/Today",
+    "232": "Days_and_Time/Tomorrow",
+    "233": "Home/Tool",
+    "234": "Means_of_Transportation/Train",
+    "235": "Places/Train Station",
+    "236": "Means_of_Transportation/train ticket",
+    "237": "Means_of_Transportation/Transportation",
+    "238": "Means_of_Transportation/Truck",
+    "239": "Days_and_Time/Tuesday",
+    "240": "Adjectives/Ugly",
+    "241": "Places/University",
+    "242": "Jobs/Waiter",
+    "243": "Society/War",
+    "244": "Adjectives/warm",
+    "245": "Pronouns/we",
+    "246": "Adjectives/weak",
+    "247": "Days_and_Time/Wednesday",
+    "248": "Days_and_Time/Week",
+    "249": "Adjectives/wet",
+    "250": "Colours/White",
+    "251": "Adjectives/wide",
+    "252": "People/Wife",
+    "253": "Home/Window",
+    "254": "Seasons/Winter",
+    "255": "People/Woman",
+    "256": "Days_and_Time/Year",
+    "257": "Colours/Yellow",
+    "258": "Days_and_Time/Yesterday",
+    "259": "Pronouns/you",
+    "260": "Pronouns/you (plural)",
+    "261": "Adjectives/young"
+  },
+  "idx_to_meta": {
+    "0": {
+      "category": "Jobs",
+      "class_name": "Actor",
+      "video_count": 14
+    },
+    "1": {
+      "category": "People",
+      "class_name": "Adult",
+      "video_count": 20
+    },
+    "2": {
+      "category": "Days_and_Time",
+      "class_name": "Afternoon",
+      "video_count": 14
+    },
+    "3": {
+      "category": "Adjectives",
+      "class_name": "alive",
+      "video_count": 8
+    },
+    "4": {
+      "category": "Greetings",
+      "class_name": "Alright",
+      "video_count": 21
+    },
+    "5": {
+      "category": "Animals",
+      "class_name": "Animal",
+      "video_count": 20
+    },
+    "6": {
+      "category": "Jobs",
+      "class_name": "Artist",
+      "video_count": 14
+    },
+    "7": {
+      "category": "Society",
+      "class_name": "Attack",
+      "video_count": 15
+    },
+    "8": {
+      "category": "Jobs",
+      "class_name": "Author",
+      "video_count": 14
+    },
+    "9": {
+      "category": "People",
+      "class_name": "Baby",
+      "video_count": 20
+    },
+    "10": {
+      "category": "Adjectives",
+      "class_name": "bad",
+      "video_count": 21
+    },
+    "11": {
+      "category": "Home",
+      "class_name": "Bag",
+      "video_count": 14
+    },
+    "12": {
+      "category": "Society",
+      "class_name": "Ball",
+      "video_count": 15
+    },
+    "13": {
+      "category": "Places",
+      "class_name": "Bank",
+      "video_count": 20
+    },
+    "14": {
+      "category": "Home",
+      "class_name": "Bathroom",
+      "video_count": 14
+    },
+    "15": {
+      "category": "Adjectives",
+      "class_name": "Beautiful",
+      "video_count": 8
+    },
+    "16": {
+      "category": "Home",
+      "class_name": "Bed",
+      "video_count": 14
+    },
+    "17": {
+      "category": "Home",
+      "class_name": "Bedroom",
+      "video_count": 14
+    },
+    "18": {
+      "category": "Means_of_Transportation",
+      "class_name": "Bicycle",
+      "video_count": 20
+    },
+    "19": {
+      "category": "Adjectives",
+      "class_name": "big large",
+      "video_count": 21
+    },
+    "20": {
+      "category": "Society",
+      "class_name": "Bill",
+      "video_count": 14
+    },
+    "21": {
+      "category": "Animals",
+      "class_name": "Bird",
+      "video_count": 20
+    },
+    "22": {
+      "category": "Colours",
+      "class_name": "Black",
+      "video_count": 20
+    },
+    "23": {
+      "category": "Adjectives",
+      "class_name": "Blind",
+      "video_count": 8
+    },
+    "24": {
+      "category": "Colours",
+      "class_name": "Blue",
+      "video_count": 20
+    },
+    "25": {
+      "category": "Means_of_Transportation",
+      "class_name": "Boat",
+      "video_count": 21
+    },
+    "26": {
+      "category": "Home",
+      "class_name": "Book",
+      "video_count": 14
+    },
+    "27": {
+      "category": "Home",
+      "class_name": "Box",
+      "video_count": 14
+    },
+    "28": {
+      "category": "People",
+      "class_name": "Boy",
+      "video_count": 21
+    },
+    "29": {
+      "category": "People",
+      "class_name": "Brother",
+      "video_count": 21
+    },
+    "30": {
+      "category": "Colours",
+      "class_name": "Brown",
+      "video_count": 21
+    },
+    "31": {
+      "category": "Means_of_Transportation",
+      "class_name": "Bus",
+      "video_count": 20
+    },
+    "32": {
+      "category": "Electronics",
+      "class_name": "Camera",
+      "video_count": 14
+    },
+    "33": {
+      "category": "Means_of_Transportation",
+      "class_name": "Car",
+      "video_count": 20
+    },
+    "34": {
+      "category": "Home",
+      "class_name": "Card",
+      "video_count": 14
+    },
+    "35": {
+      "category": "Animals",
+      "class_name": "Cat",
+      "video_count": 20
+    },
+    "36": {
+      "category": "Electronics",
+      "class_name": "Cell phone",
+      "video_count": 14
+    },
+    "37": {
+      "category": "Home",
+      "class_name": "Chair",
+      "video_count": 14
+    },
+    "38": {
+      "category": "Adjectives",
+      "class_name": "cheap",
+      "video_count": 8
+    },
+    "39": {
+      "category": "People",
+      "class_name": "Child",
+      "video_count": 20
+    },
+    "40": {
+      "category": "Places",
+      "class_name": "City",
+      "video_count": 20
+    },
+    "41": {
+      "category": "Adjectives",
+      "class_name": "clean",
+      "video_count": 8
+    },
+    "42": {
+      "category": "Electronics",
+      "class_name": "Clock",
+      "video_count": 13
+    },
+    "43": {
+      "category": "Clothes",
+      "class_name": "Clothing",
+      "video_count": 20
+    },
+    "44": {
+      "category": "Adjectives",
+      "class_name": "cold",
+      "video_count": 20
+    },
+    "45": {
+      "category": "Colours",
+      "class_name": "Colour",
+      "video_count": 20
+    },
+    "46": {
+      "category": "Electronics",
+      "class_name": "Computer",
+      "video_count": 14
+    },
+    "47": {
+      "category": "Adjectives",
+      "class_name": "cool",
+      "video_count": 21
+    },
+    "48": {
+      "category": "Places",
+      "class_name": "Court",
+      "video_count": 20
+    },
+    "49": {
+      "category": "Animals",
+      "class_name": "Cow",
+      "video_count": 21
+    },
+    "50": {
+      "category": "People",
+      "class_name": "Crowd",
+      "video_count": 20
+    },
+    "51": {
+      "category": "Adjectives",
+      "class_name": "curved",
+      "video_count": 8
+    },
+    "52": {
+      "category": "People",
+      "class_name": "Daughter",
+      "video_count": 20
+    },
+    "53": {
+      "category": "Adjectives",
+      "class_name": "dead",
+      "video_count": 8
+    },
+    "54": {
+      "category": "Adjectives",
+      "class_name": "Deaf",
+      "video_count": 8
+    },
+    "55": {
+      "category": "Society",
+      "class_name": "Death",
+      "video_count": 14
+    },
+    "56": {
+      "category": "Adjectives",
+      "class_name": "deep",
+      "video_count": 8
+    },
+    "57": {
+      "category": "Adjectives",
+      "class_name": "dirty",
+      "video_count": 8
+    },
+    "58": {
+      "category": "Jobs",
+      "class_name": "Doctor",
+      "video_count": 14
+    },
+    "59": {
+      "category": "Animals",
+      "class_name": "Dog",
+      "video_count": 20
+    },
+    "60": {
+      "category": "Home",
+      "class_name": "Door",
+      "video_count": 14
+    },
+    "61": {
+      "category": "Home",
+      "class_name": "Dream",
+      "video_count": 14
+    },
+    "62": {
+      "category": "Clothes",
+      "class_name": "Dress",
+      "video_count": 20
+    },
+    "63": {
+      "category": "Adjectives",
+      "class_name": "dry",
+      "video_count": 21
+    },
+    "64": {
+      "category": "Society",
+      "class_name": "Election",
+      "video_count": 14
+    },
+    "65": {
+      "category": "Society",
+      "class_name": "Energy",
+      "video_count": 14
+    },
+    "66": {
+      "category": "Days_and_Time",
+      "class_name": "Evening",
+      "video_count": 14
+    },
+    "67": {
+      "category": "Seasons",
+      "class_name": "Ex. Monsoon",
+      "video_count": 14
+    },
+    "68": {
+      "category": "Society",
+      "class_name": "Exercise",
+      "video_count": 14
+    },
+    "69": {
+      "category": "Adjectives",
+      "class_name": "expensive",
+      "video_count": 8
+    },
+    "70": {
+      "category": "Seasons",
+      "class_name": "Fall",
+      "video_count": 15
+    },
+    "71": {
+      "category": "People",
+      "class_name": "Family",
+      "video_count": 17
+    },
+    "72": {
+      "category": "Adjectives",
+      "class_name": "famous",
+      "video_count": 8
+    },
+    "73": {
+      "category": "Electronics",
+      "class_name": "Fan",
+      "video_count": 15
+    },
+    "74": {
+      "category": "Adjectives",
+      "class_name": "fast",
+      "video_count": 21
+    },
+    "75": {
+      "category": "People",
+      "class_name": "Father",
+      "video_count": 20
+    },
+    "76": {
+      "category": "Adjectives",
+      "class_name": "female",
+      "video_count": 8
+    },
+    "77": {
+      "category": "Animals",
+      "class_name": "Fish",
+      "video_count": 20
+    },
+    "78": {
+      "category": "Adjectives",
+      "class_name": "flat",
+      "video_count": 8
+    },
+    "79": {
+      "category": "Days_and_Time",
+      "class_name": "Friday",
+      "video_count": 14
+    },
+    "80": {
+      "category": "People",
+      "class_name": "Friend",
+      "video_count": 20
+    },
+    "81": {
+      "category": "Home",
+      "class_name": "Gift",
+      "video_count": 14
+    },
+    "82": {
+      "category": "People",
+      "class_name": "Girl",
+      "video_count": 20
+    },
+    "83": {
+      "category": "Society",
+      "class_name": "God",
+      "video_count": 14
+    },
+    "84": {
+      "category": "Adjectives",
+      "class_name": "good",
+      "video_count": 21
+    },
+    "85": {
+      "category": "Greetings",
+      "class_name": "Good afternoon",
+      "video_count": 22
+    },
+    "86": {
+      "category": "Greetings",
+      "class_name": "Good evening",
+      "video_count": 21
+    },
+    "87": {
+      "category": "Greetings",
+      "class_name": "Good Morning",
+      "video_count": 21
+    },
+    "88": {
+      "category": "Greetings",
+      "class_name": "Good night",
+      "video_count": 21
+    },
+    "89": {
+      "category": "People",
+      "class_name": "Grandfather",
+      "video_count": 17
+    },
+    "90": {
+      "category": "People",
+      "class_name": "Grandmother",
+      "video_count": 17
+    },
+    "91": {
+      "category": "Colours",
+      "class_name": "Green",
+      "video_count": 20
+    },
+    "92": {
+      "category": "Colours",
+      "class_name": "Grey",
+      "video_count": 21
+    },
+    "93": {
+      "category": "Places",
+      "class_name": "Ground",
+      "video_count": 20
+    },
+    "94": {
+      "category": "Society",
+      "class_name": "Gun",
+      "video_count": 14
+    },
+    "95": {
+      "category": "Adjectives",
+      "class_name": "happy",
+      "video_count": 21
+    },
+    "96": {
+      "category": "Adjectives",
+      "class_name": "hard",
+      "video_count": 8
+    },
+    "97": {
+      "category": "Clothes",
+      "class_name": "Hat",
+      "video_count": 20
+    },
+    "98": {
+      "category": "Pronouns",
+      "class_name": "he",
+      "video_count": 21
+    },
+    "99": {
+      "category": "Adjectives",
+      "class_name": "healthy",
+      "video_count": 21
+    },
+    "100": {
+      "category": "Adjectives",
+      "class_name": "heavy",
+      "video_count": 8
+    },
+    "101": {
+      "category": "Greetings",
+      "class_name": "Hello",
+      "video_count": 21
+    },
+    "102": {
+      "category": "Adjectives",
+      "class_name": "high",
+      "video_count": 8
+    },
+    "103": {
+      "category": "Animals",
+      "class_name": "Horse",
+      "video_count": 20
+    },
+    "104": {
+      "category": "Places",
+      "class_name": "Hospital",
+      "video_count": 20
+    },
+    "105": {
+      "category": "Adjectives",
+      "class_name": "hot",
+      "video_count": 21
+    },
+    "106": {
+      "category": "Days_and_Time",
+      "class_name": "Hour",
+      "video_count": 14
+    },
+    "107": {
+      "category": "Places",
+      "class_name": "House",
+      "video_count": 20
+    },
+    "108": {
+      "category": "Greetings",
+      "class_name": "How are you",
+      "video_count": 21
+    },
+    "109": {
+      "category": "People",
+      "class_name": "Husband",
+      "video_count": 20
+    },
+    "110": {
+      "category": "Pronouns",
+      "class_name": "I",
+      "video_count": 21
+    },
+    "111": {
+      "category": "Places",
+      "class_name": "India",
+      "video_count": 20
+    },
+    "112": {
+      "category": "Pronouns",
+      "class_name": "it",
+      "video_count": 21
+    },
+    "113": {
+      "category": "Jobs",
+      "class_name": "Job",
+      "video_count": 14
+    },
+    "114": {
+      "category": "Home",
+      "class_name": "Key",
+      "video_count": 14
+    },
+    "115": {
+      "category": "People",
+      "class_name": "King",
+      "video_count": 20
+    },
+    "116": {
+      "category": "Home",
+      "class_name": "Kitchen",
+      "video_count": 14
+    },
+    "117": {
+      "category": "Electronics",
+      "class_name": "Lamp",
+      "video_count": 14
+    },
+    "118": {
+      "category": "Electronics",
+      "class_name": "Laptop",
+      "video_count": 14
+    },
+    "119": {
+      "category": "Jobs",
+      "class_name": "Lawyer",
+      "video_count": 14
+    },
+    "120": {
+      "category": "Home",
+      "class_name": "Letter",
+      "video_count": 14
+    },
+    "121": {
+      "category": "Places",
+      "class_name": "Library",
+      "video_count": 20
+    },
+    "122": {
+      "category": "Adjectives",
+      "class_name": "light",
+      "video_count": 8
+    },
+    "123": {
+      "category": "Places",
+      "class_name": "Location",
+      "video_count": 20
+    },
+    "124": {
+      "category": "Home",
+      "class_name": "Lock",
+      "video_count": 14
+    },
+    "125": {
+      "category": "Adjectives",
+      "class_name": "long",
+      "video_count": 21
+    },
+    "126": {
+      "category": "Adjectives",
+      "class_name": "loose",
+      "video_count": 8
+    },
+    "127": {
+      "category": "Adjectives",
+      "class_name": "loud",
+      "video_count": 21
+    },
+    "128": {
+      "category": "Adjectives",
+      "class_name": "low",
+      "video_count": 8
+    },
+    "129": {
+      "category": "Adjectives",
+      "class_name": "male",
+      "video_count": 8
+    },
+    "130": {
+      "category": "People",
+      "class_name": "Man",
+      "video_count": 20
+    },
+    "131": {
+      "category": "Jobs",
+      "class_name": "Manager",
+      "video_count": 14
+    },
+    "132": {
+      "category": "Places",
+      "class_name": "Market",
+      "video_count": 20
+    },
+    "133": {
+      "category": "Society",
+      "class_name": "Marriage",
+      "video_count": 14
+    },
+    "134": {
+      "category": "Adjectives",
+      "class_name": "Mean",
+      "video_count": 8
+    },
+    "135": {
+      "category": "Society",
+      "class_name": "Medicine",
+      "video_count": 14
+    },
+    "136": {
+      "category": "Days_and_Time",
+      "class_name": "Minute",
+      "video_count": 14
+    },
+    "137": {
+      "category": "Days_and_Time",
+      "class_name": "Monday",
+      "video_count": 14
+    },
+    "138": {
+      "category": "Society",
+      "class_name": "Money",
+      "video_count": 14
+    },
+    "139": {
+      "category": "Days_and_Time",
+      "class_name": "Month",
+      "video_count": 14
+    },
+    "140": {
+      "category": "Days_and_Time",
+      "class_name": "Morning",
+      "video_count": 14
+    },
+    "141": {
+      "category": "People",
+      "class_name": "Mother",
+      "video_count": 20
+    },
+    "142": {
+      "category": "Animals",
+      "class_name": "Mouse",
+      "video_count": 20
+    },
+    "143": {
+      "category": "Adjectives",
+      "class_name": "narrow",
+      "video_count": 21
+    },
+    "144": {
+      "category": "People",
+      "class_name": "Neighbour",
+      "video_count": 20
+    },
+    "145": {
+      "category": "Adjectives",
+      "class_name": "new",
+      "video_count": 21
+    },
+    "146": {
+      "category": "Society",
+      "class_name": "Newspaper",
+      "video_count": 14
+    },
+    "147": {
+      "category": "Adjectives",
+      "class_name": "Nice",
+      "video_count": 4
+    },
+    "148": {
+      "category": "Days_and_Time",
+      "class_name": "Night",
+      "video_count": 15
+    },
+    "149": {
+      "category": "Places",
+      "class_name": "Office",
+      "video_count": 20
+    },
+    "150": {
+      "category": "Adjectives",
+      "class_name": "old",
+      "video_count": 21
+    },
+    "151": {
+      "category": "Colours",
+      "class_name": "Orange",
+      "video_count": 20
+    },
+    "152": {
+      "category": "Home",
+      "class_name": "Page",
+      "video_count": 14
+    },
+    "153": {
+      "category": "Home",
+      "class_name": "Paint",
+      "video_count": 15
+    },
+    "154": {
+      "category": "Clothes",
+      "class_name": "Pant",
+      "video_count": 20
+    },
+    "155": {
+      "category": "Home",
+      "class_name": "Paper",
+      "video_count": 14
+    },
+    "156": {
+      "category": "People",
+      "class_name": "Parent",
+      "video_count": 20
+    },
+    "157": {
+      "category": "Places",
+      "class_name": "Park",
+      "video_count": 20
+    },
+    "158": {
+      "category": "Jobs",
+      "class_name": "Patient",
+      "video_count": 14
+    },
+    "159": {
+      "category": "Society",
+      "class_name": "Peace",
+      "video_count": 14
+    },
+    "160": {
+      "category": "Home",
+      "class_name": "Pen",
+      "video_count": 14
+    },
+    "161": {
+      "category": "Home",
+      "class_name": "Pencil",
+      "video_count": 14
+    },
+    "162": {
+      "category": "Home",
+      "class_name": "Photograph",
+      "video_count": 14
+    },
+    "163": {
+      "category": "Colours",
+      "class_name": "Pink",
+      "video_count": 20
+    },
+    "164": {
+      "category": "Means_of_Transportation",
+      "class_name": "Plane",
+      "video_count": 21
+    },
+    "165": {
+      "category": "People",
+      "class_name": "Player",
+      "video_count": 20
+    },
+    "166": {
+      "category": "Greetings",
+      "class_name": "Pleased",
+      "video_count": 21
+    },
+    "167": {
+      "category": "Clothes",
+      "class_name": "Pocket",
+      "video_count": 20
+    },
+    "168": {
+      "category": "Jobs",
+      "class_name": "Police",
+      "video_count": 14
+    },
+    "169": {
+      "category": "Adjectives",
+      "class_name": "poor",
+      "video_count": 8
+    },
+    "170": {
+      "category": "People",
+      "class_name": "President",
+      "video_count": 20
+    },
+    "171": {
+      "category": "Society",
+      "class_name": "Price",
+      "video_count": 14
+    },
+    "172": {
+      "category": "Jobs",
+      "class_name": "Priest",
+      "video_count": 15
+    },
+    "173": {
+      "category": "People",
+      "class_name": "Queen",
+      "video_count": 20
+    },
+    "174": {
+      "category": "Adjectives",
+      "class_name": "quiet",
+      "video_count": 21
+    },
+    "175": {
+      "category": "Society",
+      "class_name": "Race (ethnicity)",
+      "video_count": 14
+    },
+    "176": {
+      "category": "Electronics",
+      "class_name": "Radio",
+      "video_count": 14
+    },
+    "177": {
+      "category": "Colours",
+      "class_name": "Red",
+      "video_count": 20
+    },
+    "178": {
+      "category": "Society",
+      "class_name": "Religion",
+      "video_count": 14
+    },
+    "179": {
+      "category": "Jobs",
+      "class_name": "Reporter",
+      "video_count": 14
+    },
+    "180": {
+      "category": "Places",
+      "class_name": "Restaurant",
+      "video_count": 20
+    },
+    "181": {
+      "category": "Adjectives",
+      "class_name": "rich",
+      "video_count": 8
+    },
+    "182": {
+      "category": "Home",
+      "class_name": "Ring",
+      "video_count": 14
+    },
+    "183": {
+      "category": "Adjectives",
+      "class_name": "sad",
+      "video_count": 8
+    },
+    "184": {
+      "category": "Days_and_Time",
+      "class_name": "Saturday",
+      "video_count": 14
+    },
+    "185": {
+      "category": "Places",
+      "class_name": "School",
+      "video_count": 20
+    },
+    "186": {
+      "category": "Society",
+      "class_name": "Science",
+      "video_count": 14
+    },
+    "187": {
+      "category": "Electronics",
+      "class_name": "Screen",
+      "video_count": 14
+    },
+    "188": {
+      "category": "Seasons",
+      "class_name": "Season",
+      "video_count": 14
+    },
+    "189": {
+      "category": "Days_and_Time",
+      "class_name": "Second",
+      "video_count": 15
+    },
+    "190": {
+      "category": "Jobs",
+      "class_name": "Secretary",
+      "video_count": 14
+    },
+    "191": {
+      "category": "Adjectives",
+      "class_name": "shallow",
+      "video_count": 8
+    },
+    "192": {
+      "category": "Pronouns",
+      "class_name": "she",
+      "video_count": 21
+    },
+    "193": {
+      "category": "Clothes",
+      "class_name": "Shirt",
+      "video_count": 20
+    },
+    "194": {
+      "category": "Clothes",
+      "class_name": "Shoes",
+      "video_count": 20
+    },
+    "195": {
+      "category": "Adjectives",
+      "class_name": "short",
+      "video_count": 21
+    },
+    "196": {
+      "category": "Adjectives",
+      "class_name": "sick",
+      "video_count": 21
+    },
+    "197": {
+      "category": "Society",
+      "class_name": "Sign",
+      "video_count": 14
+    },
+    "198": {
+      "category": "People",
+      "class_name": "Sister",
+      "video_count": 20
+    },
+    "199": {
+      "category": "Clothes",
+      "class_name": "Skirt",
+      "video_count": 19
+    },
+    "200": {
+      "category": "Adjectives",
+      "class_name": "slow",
+      "video_count": 21
+    },
+    "201": {
+      "category": "Adjectives",
+      "class_name": "small little",
+      "video_count": 21
+    },
+    "202": {
+      "category": "Home",
+      "class_name": "Soap",
+      "video_count": 14
+    },
+    "203": {
+      "category": "Adjectives",
+      "class_name": "soft",
+      "video_count": 8
+    },
+    "204": {
+      "category": "Jobs",
+      "class_name": "Soldier",
+      "video_count": 14
+    },
+    "205": {
+      "category": "People",
+      "class_name": "Son",
+      "video_count": 20
+    },
+    "206": {
+      "category": "Society",
+      "class_name": "Sport",
+      "video_count": 14
+    },
+    "207": {
+      "category": "Seasons",
+      "class_name": "Spring",
+      "video_count": 14
+    },
+    "208": {
+      "category": "Places",
+      "class_name": "Store or Shop",
+      "video_count": 20
+    },
+    "209": {
+      "category": "Places",
+      "class_name": "Street or Road",
+      "video_count": 20
+    },
+    "210": {
+      "category": "Adjectives",
+      "class_name": "strong",
+      "video_count": 8
+    },
+    "211": {
+      "category": "Jobs",
+      "class_name": "Student",
+      "video_count": 14
+    },
+    "212": {
+      "category": "Clothes",
+      "class_name": "Suit",
+      "video_count": 19
+    },
+    "213": {
+      "category": "Seasons",
+      "class_name": "Summer",
+      "video_count": 14
+    },
+    "214": {
+      "category": "Days_and_Time",
+      "class_name": "Sunday",
+      "video_count": 14
+    },
+    "215": {
+      "category": "Clothes",
+      "class_name": "T-Shirt",
+      "video_count": 20
+    },
+    "216": {
+      "category": "Home",
+      "class_name": "Table",
+      "video_count": 14
+    },
+    "217": {
+      "category": "Adjectives",
+      "class_name": "tall",
+      "video_count": 21
+    },
+    "218": {
+      "category": "Jobs",
+      "class_name": "Teacher",
+      "video_count": 14
+    },
+    "219": {
+      "category": "Society",
+      "class_name": "Team",
+      "video_count": 14
+    },
+    "220": {
+      "category": "Society",
+      "class_name": "Technology",
+      "video_count": 14
+    },
+    "221": {
+      "category": "Home",
+      "class_name": "Telephone",
+      "video_count": 14
+    },
+    "222": {
+      "category": "Electronics",
+      "class_name": "Television",
+      "video_count": 14
+    },
+    "223": {
+      "category": "Places",
+      "class_name": "Temple",
+      "video_count": 20
+    },
+    "224": {
+      "category": "Greetings",
+      "class_name": "Thank you",
+      "video_count": 21
+    },
+    "225": {
+      "category": "Pronouns",
+      "class_name": "they",
+      "video_count": 21
+    },
+    "226": {
+      "category": "Adjectives",
+      "class_name": "thick",
+      "video_count": 8
+    },
+    "227": {
+      "category": "Adjectives",
+      "class_name": "thin",
+      "video_count": 4
+    },
+    "228": {
+      "category": "Days_and_Time",
+      "class_name": "Thursday",
+      "video_count": 14
+    },
+    "229": {
+      "category": "Adjectives",
+      "class_name": "tight",
+      "video_count": 8
+    },
+    "230": {
+      "category": "Days_and_Time",
+      "class_name": "Time",
+      "video_count": 15
+    },
+    "231": {
+      "category": "Days_and_Time",
+      "class_name": "Today",
+      "video_count": 14
+    },
+    "232": {
+      "category": "Days_and_Time",
+      "class_name": "Tomorrow",
+      "video_count": 14
+    },
+    "233": {
+      "category": "Home",
+      "class_name": "Tool",
+      "video_count": 14
+    },
+    "234": {
+      "category": "Means_of_Transportation",
+      "class_name": "Train",
+      "video_count": 21
+    },
+    "235": {
+      "category": "Places",
+      "class_name": "Train Station",
+      "video_count": 20
+    },
+    "236": {
+      "category": "Means_of_Transportation",
+      "class_name": "train ticket",
+      "video_count": 21
+    },
+    "237": {
+      "category": "Means_of_Transportation",
+      "class_name": "Transportation",
+      "video_count": 21
+    },
+    "238": {
+      "category": "Means_of_Transportation",
+      "class_name": "Truck",
+      "video_count": 21
+    },
+    "239": {
+      "category": "Days_and_Time",
+      "class_name": "Tuesday",
+      "video_count": 14
+    },
+    "240": {
+      "category": "Adjectives",
+      "class_name": "Ugly",
+      "video_count": 8
+    },
+    "241": {
+      "category": "Places",
+      "class_name": "University",
+      "video_count": 20
+    },
+    "242": {
+      "category": "Jobs",
+      "class_name": "Waiter",
+      "video_count": 14
+    },
+    "243": {
+      "category": "Society",
+      "class_name": "War",
+      "video_count": 14
+    },
+    "244": {
+      "category": "Adjectives",
+      "class_name": "warm",
+      "video_count": 21
+    },
+    "245": {
+      "category": "Pronouns",
+      "class_name": "we",
+      "video_count": 21
+    },
+    "246": {
+      "category": "Adjectives",
+      "class_name": "weak",
+      "video_count": 8
+    },
+    "247": {
+      "category": "Days_and_Time",
+      "class_name": "Wednesday",
+      "video_count": 14
+    },
+    "248": {
+      "category": "Days_and_Time",
+      "class_name": "Week",
+      "video_count": 14
+    },
+    "249": {
+      "category": "Adjectives",
+      "class_name": "wet",
+      "video_count": 21
+    },
+    "250": {
+      "category": "Colours",
+      "class_name": "White",
+      "video_count": 20
+    },
+    "251": {
+      "category": "Adjectives",
+      "class_name": "wide",
+      "video_count": 21
+    },
+    "252": {
+      "category": "People",
+      "class_name": "Wife",
+      "video_count": 20
+    },
+    "253": {
+      "category": "Home",
+      "class_name": "Window",
+      "video_count": 14
+    },
+    "254": {
+      "category": "Seasons",
+      "class_name": "Winter",
+      "video_count": 14
+    },
+    "255": {
+      "category": "People",
+      "class_name": "Woman",
+      "video_count": 20
+    },
+    "256": {
+      "category": "Days_and_Time",
+      "class_name": "Year",
+      "video_count": 15
+    },
+    "257": {
+      "category": "Colours",
+      "class_name": "Yellow",
+      "video_count": 20
+    },
+    "258": {
+      "category": "Days_and_Time",
+      "class_name": "Yesterday",
+      "video_count": 14
+    },
+    "259": {
+      "category": "Pronouns",
+      "class_name": "you",
+      "video_count": 21
+    },
+    "260": {
+      "category": "Pronouns",
+      "class_name": "you (plural)",
+      "video_count": 21
+    },
+    "261": {
+      "category": "Adjectives",
+      "class_name": "young",
+      "video_count": 21
+    }
+  },
+  "metadata": {
+    "dataset": "INCLUDE",
+    "description": "Indian Sign Language (ISL) dataset. Labels are canonical class names from folder metadata. Sorted alphabetically (case-insensitive) then by category.",
+    "num_classes": 262,
+    "total_videos": 4257,
+    "warn_threshold": 10,
+    "num_flagged_thin_classes": 34,
+    "generated_at": "2026-07-26T21:21:52"
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "dataset_root": "D:\\ISLtoKan\\INCLUDE dataset",
+  "scan_timestamp": "2026-07-26T21:21:51",
+  "totals": {
+    "categories": 15,
+    "classes": 262,
+    "videos": 4257,
+    "readable_videos": 4257,
+    "corrupted_videos": 0
+  },
+  "videos_per_class_stats": {
+    "min": 4.0,
+    "max": 22.0,
+    "mean": 16.2481,
+    "median": 15.0
+  },
+  "video_specs": {
+    "duration_s": {
+      "min": 1.32,
+      "max": 6.16,
+      "mean": 2.57,
+      "median": 2.48
+    },
+    "fps": {
+      "min": 25.0,
+      "max": 25.0,
+      "mean": 25.0,
+      "median": 25.0
+    },
+    "width_px": {
+      "min": 1920.0,
+      "max": 1920.0,
+      "mean": 1920.0,
+      "median": 1920.0
+    },
+    "height_px": {
+      "min": 1080.0,
+      "max": 1080.0,
+      "mean": 1080.0,
+      "median": 1080.0
+    },
+    "resolutions": {
+      "1920x1080": 4257
+    },
+    "formats": {
+      "MOV": 3652,
+      "MP4": 605
+    }
+  },
+  "inferred_signers": {
+    "unique_signer_ids": 9,
+    "note": "Signer IDs are inferred by clustering consecutive MVI serial numbers within each word class (gap threshold=20). They are NOT from official metadata.",
+    "videos_per_signer": {
+      "S01": 987,
+      "S02": 840,
+      "S03": 831,
+      "S04": 634,
+      "S05": 396,
+      "S06": 272,
+      "S07": 245,
+      "S08": 44,
+      "unknown": 8
+    }
+  },
+  "corrupted_files": [],
+  "categories": {
+    "Adjectives": {
+      "class_count": 59,
+      "video_count": 788,
+      "videos_per_class": {
+        "Beautiful": 8,
+        "Blind": 8,
+        "Deaf": 8,
+        "Mean": 8,
+        "Nice": 4,
+        "Ugly": 8,
+        "alive": 8,
+        "bad": 21,
+        "big large": 21,
+        "cheap": 8,
+        "clean": 8,
+        "cold": 20,
+        "cool": 21,
+        "curved": 8,
+        "dead": 8,
+        "deep": 8,
+        "dirty": 8,
+        "dry": 21,
+        "expensive": 8,
+        "famous": 8,
+        "fast": 21,
+        "female": 8,
+        "flat": 8,
+        "good": 21,
+        "happy": 21,
+        "hard": 8,
+        "healthy": 21,
+        "heavy": 8,
+        "high": 8,
+        "hot": 21,
+        "light": 8,
+        "long": 21,
+        "loose": 8,
+        "loud": 21,
+        "low": 8,
+        "male": 8,
+        "narrow": 21,
+        "new": 21,
+        "old": 21,
+        "poor": 8,
+        "quiet": 21,
+        "rich": 8,
+        "sad": 8,
+        "shallow": 8,
+        "short": 21,
+        "sick": 21,
+        "slow": 21,
+        "small little": 21,
+        "soft": 8,
+        "strong": 8,
+        "tall": 21,
+        "thick": 8,
+        "thin": 4,
+        "tight": 8,
+        "warm": 21,
+        "weak": 8,
+        "wet": 21,
+        "wide": 21,
+        "young": 21
+      }
+    },
+    "Animals": {
+      "class_count": 8,
+      "video_count": 161,
+      "videos_per_class": {
+        "Animal": 20,
+        "Bird": 20,
+        "Cat": 20,
+        "Cow": 21,
+        "Dog": 20,
+        "Fish": 20,
+        "Horse": 20,
+        "Mouse": 20
+      }
+    },
+    "Clothes": {
+      "class_count": 10,
+      "video_count": 198,
+      "videos_per_class": {
+        "Clothing": 20,
+        "Dress": 20,
+        "Hat": 20,
+        "Pant": 20,
+        "Pocket": 20,
+        "Shirt": 20,
+        "Shoes": 20,
+        "Skirt": 19,
+        "Suit": 19,
+        "T-Shirt": 20
+      }
+    },
+    "Colours": {
+      "class_count": 11,
+      "video_count": 222,
+      "videos_per_class": {
+        "Black": 20,
+        "Blue": 20,
+        "Brown": 21,
+        "Colour": 20,
+        "Green": 20,
+        "Grey": 21,
+        "Orange": 20,
+        "Pink": 20,
+        "Red": 20,
+        "White": 20,
+        "Yellow": 20
+      }
+    },
+    "Days_and_Time": {
+      "class_count": 21,
+      "video_count": 298,
+      "videos_per_class": {
+        "Afternoon": 14,
+        "Evening": 14,
+        "Friday": 14,
+        "Hour": 14,
+        "Minute": 14,
+        "Monday": 14,
+        "Month": 14,
+        "Morning": 14,
+        "Night": 15,
+        "Saturday": 14,
+        "Second": 15,
+        "Sunday": 14,
+        "Thursday": 14,
+        "Time": 15,
+        "Today": 14,
+        "Tomorrow": 14,
+        "Tuesday": 14,
+        "Wednesday": 14,
+        "Week": 14,
+        "Year": 15,
+        "Yesterday": 14
+      }
+    },
+    "Electronics": {
+      "class_count": 10,
+      "video_count": 140,
+      "videos_per_class": {
+        "Camera": 14,
+        "Cell phone": 14,
+        "Clock": 13,
+        "Computer": 14,
+        "Fan": 15,
+        "Lamp": 14,
+        "Laptop": 14,
+        "Radio": 14,
+        "Screen": 14,
+        "Television": 14
+      }
+    },
+    "Greetings": {
+      "class_count": 9,
+      "video_count": 190,
+      "videos_per_class": {
+        "Alright": 21,
+        "Good Morning": 21,
+        "Good afternoon": 22,
+        "Good evening": 21,
+        "Good night": 21,
+        "Hello": 21,
+        "How are you": 21,
+        "Pleased": 21,
+        "Thank you": 21
+      }
+    },
+    "Home": {
+      "class_count": 27,
+      "video_count": 379,
+      "videos_per_class": {
+        "Bag": 14,
+        "Bathroom": 14,
+        "Bed": 14,
+        "Bedroom": 14,
+        "Book": 14,
+        "Box": 14,
+        "Card": 14,
+        "Chair": 14,
+        "Door": 14,
+        "Dream": 14,
+        "Gift": 14,
+        "Key": 14,
+        "Kitchen": 14,
+        "Letter": 14,
+        "Lock": 14,
+        "Page": 14,
+        "Paint": 15,
+        "Paper": 14,
+        "Pen": 14,
+        "Pencil": 14,
+        "Photograph": 14,
+        "Ring": 14,
+        "Soap": 14,
+        "Table": 14,
+        "Telephone": 14,
+        "Tool": 14,
+        "Window": 14
+      }
+    },
+    "Jobs": {
+      "class_count": 16,
+      "video_count": 225,
+      "videos_per_class": {
+        "Actor": 14,
+        "Artist": 14,
+        "Author": 14,
+        "Doctor": 14,
+        "Job": 14,
+        "Lawyer": 14,
+        "Manager": 14,
+        "Patient": 14,
+        "Police": 14,
+        "Priest": 15,
+        "Reporter": 14,
+        "Secretary": 14,
+        "Soldier": 14,
+        "Student": 14,
+        "Teacher": 14,
+        "Waiter": 14
+      }
+    },
+    "Means_of_Transportation": {
+      "class_count": 9,
+      "video_count": 186,
+      "videos_per_class": {
+        "Bicycle": 20,
+        "Boat": 21,
+        "Bus": 20,
+        "Car": 20,
+        "Plane": 21,
+        "Train": 21,
+        "Transportation": 21,
+        "Truck": 21,
+        "train ticket": 21
+      }
+    },
+    "People": {
+      "class_count": 26,
+      "video_count": 513,
+      "videos_per_class": {
+        "Adult": 20,
+        "Baby": 20,
+        "Boy": 21,
+        "Brother": 21,
+        "Child": 20,
+        "Crowd": 20,
+        "Daughter": 20,
+        "Family": 17,
+        "Father": 20,
+        "Friend": 20,
+        "Girl": 20,
+        "Grandfather": 17,
+        "Grandmother": 17,
+        "Husband": 20,
+        "King": 20,
+        "Man": 20,
+        "Mother": 20,
+        "Neighbour": 20,
+        "Parent": 20,
+        "Player": 20,
+        "President": 20,
+        "Queen": 20,
+        "Sister": 20,
+        "Son": 20,
+        "Wife": 20,
+        "Woman": 20
+      }
+    },
+    "Places": {
+      "class_count": 19,
+      "video_count": 380,
+      "videos_per_class": {
+        "Bank": 20,
+        "City": 20,
+        "Court": 20,
+        "Ground": 20,
+        "Hospital": 20,
+        "House": 20,
+        "India": 20,
+        "Library": 20,
+        "Location": 20,
+        "Market": 20,
+        "Office": 20,
+        "Park": 20,
+        "Restaurant": 20,
+        "School": 20,
+        "Store or Shop": 20,
+        "Street or Road": 20,
+        "Temple": 20,
+        "Train Station": 20,
+        "University": 20
+      }
+    },
+    "Pronouns": {
+      "class_count": 8,
+      "video_count": 168,
+      "videos_per_class": {
+        "I": 21,
+        "he": 21,
+        "it": 21,
+        "she": 21,
+        "they": 21,
+        "we": 21,
+        "you": 21,
+        "you (plural)": 21
+      }
+    },
+    "Seasons": {
+      "class_count": 6,
+      "video_count": 85,
+      "videos_per_class": {
+        "Ex. Monsoon": 14,
+        "Fall": 15,
+        "Season": 14,
+        "Spring": 14,
+        "Summer": 14,
+        "Winter": 14
+      }
+    },
+    "Society": {
+      "class_count": 23,
+      "video_count": 324,
+      "videos_per_class": {
+        "Attack": 15,
+        "Ball": 15,
+        "Bill": 14,
+        "Death": 14,
+        "Election": 14,
+        "Energy": 14,
+        "Exercise": 14,
+        "God": 14,
+        "Gun": 14,
+        "Marriage": 14,
+        "Medicine": 14,
+        "Money": 14,
+        "Newspaper": 14,
+        "Peace": 14,
+        "Price": 14,
+        "Race (ethnicity)": 14,
+        "Religion": 14,
+        "Science": 14,
+        "Sign": 14,
+        "Sport": 14,
+        "Team": 14,
+        "Technology": 14,
+        "War": 14
+      }
+    }
+  }
+}
