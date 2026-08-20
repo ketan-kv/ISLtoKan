@@ -50,8 +50,9 @@ class MediaPipeVideoExtractor:
     ) -> None:
         self._project_root = Path(project_root) if project_root else Path.cwd()
         self._extractor = HolisticExtractor(
-            min_detection_confidence=min_detection_confidence,
-            min_tracking_confidence=min_tracking_confidence,
+            min_face_detection_confidence=min_detection_confidence,
+            min_pose_detection_confidence=min_detection_confidence,
+            min_hand_landmarks_confidence=min_tracking_confidence,
             model_complexity=model_complexity,
         )
 

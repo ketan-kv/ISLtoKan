@@ -1,8 +1,8 @@
 """
 Landmark Sequence Augmenter for INCLUDE Dataset.
 
-Applies configurable, domain-informed sequence augmentations on 345-dim
-MediaPipe Holistic landmark features (T, 345):
+Applies configurable, domain-informed sequence augmentations on 321-dim
+MediaPipe Holistic landmark features (T, 321):
 
   1. Horizontal Mirroring (p_mirror):
      - Swaps Left and Right hand landmark blocks.
@@ -32,7 +32,7 @@ Usage
     # Enable all augmentations with defaults
     config = AugmentConfig(enabled=True)
     augmenter = LandmarkAugmenter(config)
-    aug_seq = augmenter(seq)  # shape (T_aug, 345)
+    aug_seq = augmenter(seq)  # shape (T_aug, 321)
 
     # Enable only horizontal mirroring and speed variation
     config = AugmentConfig(
@@ -91,10 +91,6 @@ POSE_SWAP_PERM: List[int] = [
     20, 19,    # Index: Left(19) <-> Right(20)
     22, 21,    # Thumbs: Left(21) <-> Right(22)
     24, 23,    # Hips: Left(23) <-> Right(24)
-    26, 25,    # Knees: Left(25) <-> Right(26)
-    28, 27,    # Ankles: Left(27) <-> Right(28)
-    30, 29,    # Heels: Left(29) <-> Right(30)
-    32, 31,    # Foot index: Left(31) <-> Right(32)
 ]
 assert len(POSE_SWAP_PERM) == N_POSE_LM
 
@@ -153,7 +149,7 @@ class AugmentConfig:
 
 def mirror_landmarks(seq: np.ndarray) -> np.ndarray:
     """
-    Horizontally mirror landmark sequence (T, 345).
+    Horizontally mirror landmark sequence (T, 321).
 
     - Inverts X coordinates (x -> -x).
     - Swaps left & right pose landmarks.
@@ -184,7 +180,7 @@ def mirror_landmarks(seq: np.ndarray) -> np.ndarray:
         frame[LHAND_START:LHAND_END] = rhand.flatten()
         frame[RHAND_START:RHAND_END] = lhand.flatten()
 
-        # --- 3. Face (225..345) ---
+        # --- 3. Face (225..321) ---
         face = frame[FACE_START:FACE_END].reshape(N_FACE_LM, 3)
         face_swapped = face[FACE_SWAP_PERM].copy()
         face_swapped[:, 0] *= -1.0  # Invert X
@@ -275,9 +271,9 @@ class LandmarkAugmenter:
 
     def __call__(self, seq: np.ndarray) -> np.ndarray:
         """
-        Augment a sequence array of shape (T, 345).
+        Augment a sequence array of shape (T, 321).
 
-        Returns augmented array of shape (T_aug, 345).
+        Returns augmented array of shape (T_aug, 321).
         """
         if not self.config.enabled:
             return seq.copy()

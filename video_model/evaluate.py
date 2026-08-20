@@ -61,7 +61,7 @@ def evaluate_fold(
 
     # 2. Instantiate & Load Model
     model = SignLanguageLSTM(
-        input_dim=345,
+        input_dim=321,
         hidden_dim=256,
         num_layers=2,
         num_classes=num_classes,

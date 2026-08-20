@@ -19,7 +19,7 @@ class SignLanguageLSTM(nn.Module):
     Parameters
     ----------
     input_dim : int
-        Input feature dimension per frame (default: 345).
+        Input feature dimension per frame (default: 321).
     hidden_dim : int
         Hidden dimension of the LSTM (default: 256).
     num_layers : int
@@ -34,7 +34,7 @@ class SignLanguageLSTM(nn.Module):
 
     def __init__(
         self,
-        input_dim: int = 345,
+        input_dim: int = 321,
         hidden_dim: int = 256,
         num_layers: int = 2,
         num_classes: int = 262,
@@ -97,7 +97,7 @@ class SignLanguageLSTM(nn.Module):
         """
         B, T, D = features.shape
 
-        # 1. Linear Projection: (B, T, 345) -> (B, T, hidden_dim)
+        # 1. Linear Projection: (B, T, 321) -> (B, T, hidden_dim)
         x = self.projection(features)
 
         # Ensure lengths are CPU int64 for pack_padded_sequence

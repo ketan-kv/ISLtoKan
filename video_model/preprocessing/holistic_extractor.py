@@ -53,24 +53,24 @@ HOLISTIC_MODEL_URL = (
 # ---------------------------------------------------------------------------
 # Feature vector layout
 # ---------------------------------------------------------------------------
-N_POSE_LM    = 33
+N_POSE_LM    = 25
 N_HAND_LM    = 21
 N_FACE_LM    = 40
 
-POSE_DIM     = N_POSE_LM  * 3   #  99
+POSE_DIM     = N_POSE_LM  * 3   #  75
 HAND_DIM     = N_HAND_LM  * 3   #  63
 FACE_DIM     = N_FACE_LM  * 3   # 120
 
 POSE_START   = 0
-POSE_END     = POSE_DIM                    #  99
-LHAND_START  = POSE_END                    #  99
-LHAND_END    = LHAND_START + HAND_DIM      # 162
-RHAND_START  = LHAND_END                   # 162
-RHAND_END    = RHAND_START + HAND_DIM      # 225
-FACE_START   = RHAND_END                   # 225
-FACE_END     = FACE_START + FACE_DIM       # 345
+POSE_END     = POSE_DIM                    #  75
+LHAND_START  = POSE_END                    #  75
+LHAND_END    = LHAND_START + HAND_DIM      # 138
+RHAND_START  = LHAND_END                   # 138
+RHAND_END    = RHAND_START + HAND_DIM      # 201
+FACE_START   = RHAND_END                   # 201
+FACE_END     = FACE_START + FACE_DIM       # 321
 
-FEATURE_DIM  = FACE_END                    # 345
+FEATURE_DIM  = FACE_END                    # 321
 
 # ---------------------------------------------------------------------------
 # MediaPipe landmark indices used for normalization
@@ -120,8 +120,6 @@ _POSE_CONNECTIONS: List[Tuple[int, int]] = [
     (11, 12), (11, 13), (13, 15), (15, 17), (15, 19), (15, 21), (17, 19),
     (12, 14), (14, 16), (16, 18), (16, 20), (16, 22), (18, 20),
     (11, 23), (12, 24), (23, 24),
-    (23, 25), (24, 26), (25, 27), (26, 28),
-    (27, 29), (28, 30), (29, 31), (30, 32), (27, 31), (28, 32),
 ]
 _HAND_CONNECTIONS: List[Tuple[int, int]] = [
     (0, 1), (1, 2), (2, 3), (3, 4),
@@ -144,10 +142,10 @@ def _lm_to_array(landmarks: List[Any]) -> np.ndarray:
 
 def _normalize_pose(landmarks: List[Any]) -> np.ndarray:
     """
-    Normalize 33 pose landmarks → 99-dim float32 vector.
+    Normalize 25 upper-body pose landmarks → 75-dim float32 vector.
     Origin: hip midpoint. Scale: shoulder width.
     """
-    coords = _lm_to_array(landmarks)  # (33, 3)
+    coords = _lm_to_array(landmarks)[:N_POSE_LM]  # (25, 3)
     hip_mid = (coords[POSE_LEFT_HIP_IDX] + coords[POSE_RIGHT_HIP_IDX]) / 2.0
     coords -= hip_mid
     scale = float(np.linalg.norm(coords[POSE_LEFT_SHLD_IDX] - coords[POSE_RIGHT_SHLD_IDX]))

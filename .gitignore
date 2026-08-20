@@ -34,3 +34,6 @@ cv_run_*.txt
 grand_experiment.log
 resume_grand_experiment.log
 include_backup_originals/
+video_model/evaluation_frames/
+video_model/training_log_fold*.csv
+video_model/video_model.pt
