@@ -35,7 +35,15 @@ Install the Python dependencies listed in `requirements.txt`.
 pip install -r requirements.txt
 ```
 
-3. Make sure your dataset is present under `data/dataset/` using numeric label folders such as `0`, `1`, `2`, and so on.
+3. Make sure your image dataset is present under `data/dataset/` using numeric label folders such as `0`, `1`, `2`, and so on.
+
+### Video Dataset (INCLUDE)
+
+For the full continuous video recognition pipeline, this project uses the **INCLUDE** (Indian Sign Language) dataset.
+* **Official Website:** [https://sign-language.ai4bharat.org/](https://sign-language.ai4bharat.org/)
+* **Download Link:** [http://bit.ly/include_dl](http://bit.ly/include_dl) (Official download script)
+
+Once downloaded, place the raw video files into `video_dataset/INCLUDE dataset/` before running the video extraction scripts.
 
 ## Training workflow
 
