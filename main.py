@@ -23,9 +23,15 @@ import config
 from extractor import MediaPipeExtractor
 from translator import DIGIT_TO_KANNADA
 
-# Video Recognition Pipeline Imports
-from video_model.preprocessing.video_extractor import MediaPipeVideoExtractor
-from video_model.inference.inference_pipeline import VideoInferencePipeline
+# Video Recognition Pipeline Imports (optional)
+try:
+    from video_model.preprocessing.video_extractor import MediaPipeVideoExtractor
+    from video_model.inference.inference_pipeline import VideoInferencePipeline
+    VIDEO_MODEL_AVAILABLE = True
+except ImportError:
+    VIDEO_MODEL_AVAILABLE = False
+    MediaPipeVideoExtractor = None
+    VideoInferencePipeline = None
 
 WORD_TO_KANNADA: Dict[str, str] = {
     "book": "ಪುಸ್ತಕ",
