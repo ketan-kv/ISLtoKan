@@ -1,48 +1,48 @@
-# Project Handoff: ISL Word-Level Recognition Pipeline
+# Project Handoff: Sign2Kannada Complete Pipeline
 
-This document provides a fast, scannable overview of the project's current state, architecture, findings, and setup gotchas for anyone picking up this repository.
+This document provides a comprehensive, chronological overview of the project's evolution, architecture, key discoveries, and current state. It serves as a master guide for anyone picking up this repository.
 
-## 1. Pipeline Architecture
-The pipeline translates raw Indian Sign Language (ISL) video clips (from the INCLUDE dataset) into 262-class word predictions.
+---
 
-* **Metadata Cataloging (`video_model/dataset/catalog_include.py`)**: Parses the INCLUDE dataset directory structure and creates metadata CSVs tracking file paths and signer IDs.
-* **Landmark Extraction (`video_model/preprocessing/batch_extract_include.py`)**: Uses MediaPipe Holistic to extract pose, hand, and face landmarks from videos, saving them as `.npy` arrays (345 dimensions per frame).
-* **Data Interpolation (`interpolate_landmarks.py`)**: Reads the raw `.npy` arrays and linearly interpolates any zero-vector gaps (≤ 10 frames) caused by momentary occlusions or MediaPipe failures.
-* **Data Splitting (`video_model/dataset/create_splits.py`)**: Generates 5 signer-disjoint cross-validation folds.
-* **Model Definition (`video_model/models/lstm_model.py`)**: A PyTorch LSTM model.
-* **Training Engine (`video_model/train_lstm.py` & `video_model/run_all_folds.py`)**: Orchestrates the 5-fold CV loop, handles dataset loading/augmentation, trains the model, tracks best epochs, and outputs evaluations.
+## 1. Genesis: The Static Image Model (Digits)
+The project began as an image-based static gesture recognizer focusing on Indian Sign Language numbers. 
+* **Pipeline:** Raw images -> `preprocess.py` (MediaPipe Hands, 21 landmarks) -> CSV -> `train.py` (KNeighborsClassifier) -> `model.pkl`.
+* **The Right-Hand Problem:** The dataset heavily favored left hands, causing severe right-hand inaccuracies. We solved this by writing `mirror_dataset.py`, horizontally flipping all images to balance the dataset synthetically.
+* **UI & Translation:** The live webcam feed in `main.py` mapped predictions through `translator.py` and rendered native Kannada scripts to the screen using a bundled TTF font (`draw_kannada_text`).
 
-## 2. Best-Known Configuration
-Our most robust configuration reliably scores around **~54.2% mean CV accuracy** (signer-disjoint) across 262 classes.
-* **Data**: Interpolated `.npy` dataset (fixes missing hand frames).
-* **Sequence Length**: `max_seq_len=60` (truncates/pads to 60 frames).
-* **Augmentation**: `--augment` enabled (spatial jitter, temporal scaling).
-* **Evaluation Protocol**: 5-Fold Cross-Validation (strictly **Signer-Disjoint**).
+## 2. The Pivot: Video-Based Sequence Modeling (Words)
+Static frames were insufficient to capture the temporal flow of actual sign language words. We pivoted to a continuous video recognition pipeline using the **INCLUDE** dataset (4,256 videos across 262 ISL word classes).
+* **Metadata & Splits:** We cataloged the dataset (`catalog_include.py`), built class vocabularies (`build_vocab.py`), and strictly split the data into 5 **Signer-Disjoint** cross-validation folds (`create_splits.py`).
+* **Holistic Extraction:** We built `batch_extract_include.py` and `holistic_extractor.py` to run MediaPipe Holistic over every video frame. We originally extracted 345-dimensional vectors per frame (Pose, Left Hand, Right Hand).
 
-*(Note: We are currently queuing a massive multi-seed benchmark of the interpolated data WITH the `--augment` flag to formally establish the absolute peak accuracy. Previous non-augmented baseline was 54.22% ± 15.77%.)*
+## 3. The LSTM Architecture & CV Rigor
+* **Model:** We built a robust PyTorch LSTM (`lstm_model.py`) utilizing `pack_padded_sequence` to efficiently process variable-length video clips (up to 60 frames).
+* **Evaluation Rigor:** We realized that standard 80/20 train/test splits used by many published papers leak the same signers into the test set, leading to falsely inflated accuracies (87-97%) because the model memorizes clothing/backgrounds. We strictly adhered to 5-Fold Signer-Disjoint CV to evaluate true generalization to unseen people.
 
-## 3. Critical Bugs Found & Fixed
-* **`pack_padded_sequence` Bug**: PyTorch crashes if sequence lengths passed to `pack_padded_sequence` exceed the tensor's actual temporal dimension. **Fix:** Added `torch.clamp(lengths, min=1, max=T)` right before packing inside `lstm_model.py`.
-* **Epoch Checkpointing Mixup**: The evaluation script was mistakenly loading the `best_loss` checkpoint instead of the `best_acc` checkpoint when parsing results, severely under-reporting true peak accuracy. **Fix:** Explicitly split saving and loading logic to trace both.
+## 4. Key Discovery I: Data Interpolation
+During early evaluation, we noticed signers S01 and S03 performed abysmally (~30% vs ~70% for others). 
+* **The Root Cause:** These signers had poor lighting/framing, causing MediaPipe to frequently lose hand tracking for 2-8 frames mid-sign, yielding zero-vectors that destroyed the LSTM's temporal flow.
+* **The Fix:** We built `interpolate_landmarks.py` to linearly interpolate and forward-fill missing landmark gaps (≤ 10 frames). This provided a massive **+8.3% accuracy boost** for the struggling signers.
 
-## 4. Investigations: S01 & S03 Underperformance
-Folds 0 (Signer S01) and 2 (Signer S03) historically performed much worse than others (often in the 30% range).
-* **Theory 1 (Dead Hand Bias)**: Ruled out. The model wasn't just predicting a "safe class" when encountering 0-vectors (no hands detected).
-* **Theory 2 (Data Imbalance)**: Ruled out. The target classes for these signers were not disproportionately rare.
-* **Theory 3 (Severe Occlusion)**: **Confirmed.** S01 and S03 had very poor lighting or framing, causing MediaPipe to frequently lose hand tracking for 2-8 frames mid-sign. 
-* **Solution**: The `interpolate_landmarks.py` script bridges gaps ≤ 10 frames via forward-fill/linear interpolation, which provided a massive **+8.3% accuracy boost** specifically for S03.
+## 5. Key Discovery II: Slicing Hallucinated Leg Noise
+We ran a massive "Grand Experiment" on the interpolated data across 3 seeds (15 folds total), establishing a true baseline of **54.22% ± 15.77%**.
+* **The Hypothesis:** The INCLUDE dataset videos are primarily waist-up. However, MediaPipe Pose forces predictions for legs and feet (indices 25-32). We theorized these hallucinated, off-screen leg coordinates were injecting random noise into the model.
+* **The Fix:** We updated our extractor to drop the bottom 24 pose dimensions, reducing the feature vector from 345-dim to **321-dim**. We sliced all 4,256 existing dataset files in-place to avoid re-extracting from raw video.
+* **The Result (Grand Experiment v2):** Re-running the 15-fold benchmark on the 321-dim dataset proved the hypothesis. Removing the leg noise caused a definitive jump in generalization to **56.95% ± 13.37%**.
 
-## 5. A Note on Literature Benchmarks
-You will see published papers claiming **87% - 97% accuracy** on the INCLUDE dataset. **Do not compare our 54% to these numbers.**
-* Our 5-fold CV is strictly **Signer-Disjoint** (the model never sees the test signer during training).
-* Upon close inspection of class distributions, it is mathematically near-impossible to do standard 80/20 train/test splits on INCLUDE without leaking the same signer into both sets. Most published benchmarks are suffering from **massive data leakage** (the model memorizes the signer's clothing/background rather than learning the sign). Our 54% is a true generalization metric.
+## 6. Production Deployment & Live Inference
+* **The Final Model:** We trained a final production model on a 92/8 stratified split (to maximize real-world data exposure) using the 321-dim dataset. It achieved ~83% in-distribution validation, and was saved as `production_model_v2.pt`. *(Note: True unseen signer accuracy remains ~57%, as proven by the CV).*
+* **Live Video Pipeline:** We built `inference_pipeline.py` to bring the LSTM to the real world. It uses a sliding window deque (60 frames) and Exponential Moving Average (EMA) smoothing to continuously ingest 321-dim live vectors and output stable word predictions.
+* **The HUD Integration:** `main.py` was heavily upgraded to feature a dynamic Video HUD, rendering live stability metrics, confidence bars, multi-hand stats, and Kannada translations seamlessly over the live webcam feed. 
 
-## 6. Environment & Gotchas
+---
+
+## Environment & Gotchas
 * **Python/CUDA**: The repo was developed on Windows using PyTorch compiled for CUDA 12.1. 
-  * *Known working install:* `pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121` (Python 3.10+ recommended).
-* **Windows Subprocess Quirk**: Deep PyTorch/CUDA runs on Windows frequently throw exit code `3221226505` (STATUS_HEAP_CORRUPTION) during the final script teardown *after* execution has successfully finished. If orchestrating multiple runs via `subprocess`, you **must catch and ignore this exit code** (see `resume_grand_experiment.py`) or the orchestrator will crash between runs.
+  * *Known working install:* `pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121`
+* **Windows Subprocess Quirk**: Deep PyTorch/CUDA runs on Windows frequently throw exit code `3221226505` (STATUS_HEAP_CORRUPTION) during the final script teardown *after* execution has successfully finished. If orchestrating multiple runs via `subprocess`, you **must catch and ignore this exit code** or the orchestrator will crash between runs.
 
-## 7. Regenerating Data & Checkpoints
+## Regenerating Data & Checkpoints
 Because models and datasets are large, they are `.gitignore`'d. To recreate the pipeline from scratch:
 
 **1. Generate base dataset:**
@@ -57,9 +57,16 @@ python video_model/preprocessing/batch_extract_include.py
 ```bash
 python interpolate_landmarks.py
 ```
-*(Ensure you swap `video_model/preprocessing/processed/include` and `include_interpolated` if you want to train on interpolated data).*
 
-**3. Run a standard training loop (Best Config):**
+**3. Slice out leg noise (345 -> 321 dim):**
+*(Note: If you run batch_extract_include.py fresh using the current holistic_extractor.py, it will inherently output 321-dim, skipping the need to slice).*
+
+**4. Run a standard training loop (Best Config):**
 ```bash
 python video_model/run_all_folds.py --out-dir video_model/checkpoints --max-seq-len 60 --augment
+```
+
+**5. Train production model:**
+```bash
+python video_model/train_full.py
 ```
