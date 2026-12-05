@@ -37,8 +37,6 @@ def collect_images() -> List[Tuple[str, Path]]:
     for label_dir in label_dirs:
         label = label_dir.name
         for image_path in sorted(label_dir.iterdir()):
-            if image_path.suffix.lower() in config.PROJECT_ROOT.glob("*"):  # placeholder for standard extensions check
-                pass
             if image_path.suffix.lower() in {".jpg", ".jpeg", ".png", ".bmp", ".webp"}:
                 items.append((label, image_path))
     return items
